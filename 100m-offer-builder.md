@@ -81,7 +81,7 @@ After Phase 2 answers, respond with:
 
 10. **What could you guarantee without going broke?** Think about what result you are so confident you can deliver that you'd work for free until it happens. A guarantee doesn't have to be a full refund - it just has to eliminate risk in the prospect's mind. What's the strongest version of that?
 
-11. **What is your current price point - or what range are you targeting?** If you're unsure, know that cold traffic converts best at $1,000-$6,000 for a one-time outcome-based fee. What feels right for your offer?
+11. **What is your current price point - or what range are you targeting?** If you're unsure, know that cold traffic converts best at $1,500-$6,000 for a one-time outcome-based fee (the sweet spot for unknown brands is $1,500-$4,500). What feels right for your offer?
 
 12. **What would happen AFTER the one-time offer?** Once the client sees results from your core offer, what do you naturally upsell them into? (This is your continuity offer - monthly retainer, done-for-you maintenance, expansion to other channels, etc.)
 
